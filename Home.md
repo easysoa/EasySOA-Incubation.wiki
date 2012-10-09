@@ -1,6 +1,8 @@
 This repository stores various incubation projects for EasySOA.
 
-## EasySOA v1
+## Projects
+
+### EasySOA v1
 
 * [[Building and deploying EasySOA V1]]
 * **Projects**
@@ -8,9 +10,13 @@ This repository stores various incubation projects for EasySOA.
   * **easysoa-discovery-code-mavenplugin**: A Maven plugin that allows for finding SOA information within Java sources (supports JAX-RS/JAX-WS).
   * **easysoa-samples**: A sample SOA project to test the code discovery plugin.
 
-## Other
+### Other projects
 
 * **easysoa-registry-boilerplate**: Skeleton projects from Nuxeo to quickly get started
 * **easysoa-registry-query**: 
 * **easysoa-runtime-manager**: Development of an API to manage web service runtimes (deliverable deployment/basic server control).
 * **node**: A few node.js scripts for EasySOA developers : tools, mocks, samples.
+
+## Miscellaneous
+
+* [[Contributor guidelines]]
