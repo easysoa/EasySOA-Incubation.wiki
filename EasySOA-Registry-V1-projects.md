@@ -10,7 +10,7 @@
 * **easysoa-registry-rest-client**: The matching client API. It is capable of generating a remote client using a JAX-RS interface class.
 
 ## Java 
-* **easysoa-registry-doctypes-java-api** and **easysoa-registry-doctypes-java-core**: Additions to the SOA model, that adds support for Java-specific doctypes.
+* **easysoa-registry-doctypes-java-api** and **easysoa-registry-doctypes-java-core**: Additions to the SOA model, that enable support for Java-specific doctypes.
 
 ## Packaging
 * **easysoa-registry-jsf-branding**: Customizations of the theme
