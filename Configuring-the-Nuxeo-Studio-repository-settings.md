@@ -1,4 +1,4 @@
-Use this as an example to update your **~/.m2/settings.xml** configuration. You'll need to have a [Nuxeo Studio](http://www.nuxeo.com/fr/produits/studio) account. (TODO: Alternate build solution that doesn't need to have a such account)
+Use this as an example to update your **~/.m2/settings.xml** configuration. You'll need to have a [Nuxeo Studio](http://www.nuxeo.com/fr/produits/studio) account. (TODO: Alternate build solution that doesn't require to have a such account)
 
 ```
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
