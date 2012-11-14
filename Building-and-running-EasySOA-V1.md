@@ -18,7 +18,7 @@ Type `./nuxeo.rb` without arguments to get the available commands.
 
 ### Building EasySOA V1
 
-* [Download](https://maven-eu.nuxeo.org/nexus/content/repositories/public-releases/org/nuxeo/ecm/distribution/nuxeo-distribution-tomcat/5.5.0-HF15/nuxeo-distribution-tomcat-5.5.0-HF15-nuxeo-cap.zip) and install Nuxeo DM 5.5 (Tomcat)
+* [Download](hhttps://maven-eu.nuxeo.org/nexus/content/repositories/public-releases/org/nuxeo/ecm/distribution/nuxeo-distribution-tomcat/) and install the latest Nuxeo DM 5.7 snapshot (Tomcat)
 * Clone the sources (`git clone git://github.com/easysoa/EasySOA-Incubation.git`)
 * [Configure your access to the Nuxeo Studio repository](Configuring the Nuxeo Studio repository settings)
 * From the repository root, run `mvn clean install`
