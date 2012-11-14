@@ -1,4 +1,6 @@
-Use this as an example to update your **~/.m2/settings.xml** configuration. You'll need to have a [Nuxeo Studio](http://www.nuxeo.com/fr/produits/studio) account. (TODO: Alternate build solution that doesn't require to have a such account)
+> **NOTE: This step requires a [Nuxeo Studio](http://www.nuxeo.com/fr/produits/studio) account, making building EasySOA impossible to non-NxStudio users. This is temporary and will soon be adressed.** 
+
+Use this as an example to update your **~/.m2/settings.xml** configuration. It will grant you access to the Nuxeo Studio Maven repository.
 
 ```
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
