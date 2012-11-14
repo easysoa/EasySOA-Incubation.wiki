@@ -12,7 +12,7 @@
 
 ### Ruby script documentation
 
-Type `./nuxeo.rb` without arguments to get the help.
+Type `./nuxeo.rb` without arguments to get the available commands.
 
 ## The manual way
 
