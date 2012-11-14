@@ -6,7 +6,7 @@
 * Make sure Ruby is installed
 * From a command-line console (Linux/Cygwin), browse to `./easysoa-registry-v1` and run:
 
-> ./nuxeo.rb build deploy run
+> ./nuxeo.rb fastbuild deploy run
  
 * Run Nuxeo, if everything worked the login screen should be customized to the EasySOA branding.
 
