@@ -1,4 +1,6 @@
-> **NOTE: This step requires a [Nuxeo Studio](http://www.nuxeo.com/fr/produits/studio) account, making building EasySOA impossible to non-NxStudio users. This is temporary and will soon be adressed.** 
+>Back to [[Building and running EasySOA V1]]
+
+**NOTE:** *This step requires a [Nuxeo Studio](http://www.nuxeo.com/fr/produits/studio) account, making building EasySOA impossible to non-NxStudio users. This is temporary and will soon be adressed.*
 
 Use this as an example to update your **~/.m2/settings.xml** configuration. It will grant you access to the Nuxeo Studio Maven repository.
 
