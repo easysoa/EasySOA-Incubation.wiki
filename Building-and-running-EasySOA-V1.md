@@ -3,6 +3,7 @@
 **Through scripts**
 
 * Clone the sources (`git clone git://github.com/easysoa/EasySOA-Incubation.git`)
+* [Configure your access to the Nuxeo Studio repository](Configuring the Nuxeo Studio repository settings)
 * Make sure Ruby is installed
 * From a command-line console (Linux/Cygwin), browse to `./easysoa-registry-v1` and run:
 
