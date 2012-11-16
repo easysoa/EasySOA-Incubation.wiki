@@ -27,11 +27,11 @@ Type `./nuxeo.rb` without arguments to get the available commands.
 
 ### Deploying EasySOA V1
 
-* Unzip the `nuxeo-distribution-tomcat-*-nuxeo-cap.zip` Nuxeo distribution
+* Unzip the `nuxeo-distribution-tomcat-VERSION-nuxeo-cap.zip` Nuxeo distribution
 * From a console, go to the the `bin/` directory of the unzipped Nuxeo
 * Run:
 
 > ./nuxeoctl mp-init     
-> ./nuxeoctl mp-install ../../easysoa-registry-marketplace-*.zip
+> ./nuxeoctl mp-install ../../easysoa-registry-marketplace-VERSION.zip
 
 (You might have to adjust the EasySOA package, especially if you decide to keep your distribution somewhere out of the easysoa-registry-marketplace `target/`)
