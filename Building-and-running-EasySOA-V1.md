@@ -11,7 +11,7 @@
  
 * Run Nuxeo, if everything worked the login screen should be customized to the EasySOA branding.
 
-### Ruby script documentation
+### Note: Ruby script documentation
 
 Type `./nuxeo.rb` without arguments to get the available commands.
 
