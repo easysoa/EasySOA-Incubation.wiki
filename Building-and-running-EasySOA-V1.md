@@ -35,3 +35,5 @@ Type `./nuxeo.rb` without arguments to get the available commands.
 > ./nuxeoctl mp-install ../../easysoa-registry-marketplace-VERSION.zip
 
 (You might have to adjust the EasySOA package, especially if you decide to keep your distribution somewhere out of the easysoa-registry-marketplace `target/`)
+
+* Run Nuxeo, if everything worked the login screen should be customized to the EasySOA branding.
