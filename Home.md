@@ -4,9 +4,9 @@ This repository stores various incubation projects for EasySOA.
 
 ### EasySOA v1
 
-* [[Building and running EasySOA V1]]
+* **[[Building and running EasySOA V1]]**
 * **Projects**
-  * [[easysoa-registry-v1|EasySOA Registry V1 Projects]]: The plugins required to turn Nuxeo DM into the EasySOA Registry.
+  * **[[easysoa-registry-v1|EasySOA Registry V1 Projects]]**: The plugins required to turn Nuxeo DM into the EasySOA Registry.
   * **easysoa-discovery-code-mavenplugin**: A Maven plugin that allows for finding SOA information within Java sources (supports JAX-RS/JAX-WS).
   * **easysoa-samples**: A sample SOA project to test the code discovery plugin.
 
