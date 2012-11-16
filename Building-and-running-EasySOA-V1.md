@@ -17,7 +17,7 @@ Type `./nuxeo.rb` without arguments to get the available commands.
 
 ## The manual way
 
-### Building EasySOA V1
+### Building
 
 * [Download](hhttps://maven-eu.nuxeo.org/nexus/content/repositories/public-releases/org/nuxeo/ecm/distribution/nuxeo-distribution-tomcat/) and install the latest Nuxeo DM 5.7 snapshot (Tomcat)
 * Clone the sources (`git clone git://github.com/easysoa/EasySOA-Incubation.git`)
@@ -25,7 +25,7 @@ Type `./nuxeo.rb` without arguments to get the available commands.
 * From the repository root, run `mvn clean install -Pmarketplace`
 * The libaries/bundles are packaged in `./easysoa-registry-v1/easysoa-registry-marketplace/target`.
 
-### Deploying EasySOA V1
+### Deploying
 
 * Unzip the `nuxeo-distribution-tomcat-VERSION-nuxeo-cap.zip` Nuxeo distribution
 * From a console, go to the the `bin/` directory of the unzipped Nuxeo
