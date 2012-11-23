@@ -7,7 +7,9 @@
 * **easysoa-registry-rest-server**: Implementation of the REST API. Currently, the main web services are:
   * The Registry API, used to both register SOA-related documents and access them in a RESTful fashion.
   * The Indicators API, that provides statistics about the SOA model.
+  * The Simple Registry Service : used to get informations about information services and endpoints stored in Nuxeo in a RESTFull fashion. The objects returned are more simple than those returned by Registry API.
 * **easysoa-registry-rest-client**: The matching client API. It is capable of generating a remote client using a JAX-RS interface class.
+* **easysoa-registry-integration-base: contains sample clients for the Simple registry service (FraSCAti client and CXF spring configured client)
 
 ## Java 
 * **easysoa-registry-doctypes-java-api** and **easysoa-registry-doctypes-java-core**: Additions to the SOA model, that enable support for Java-specific doctypes.
