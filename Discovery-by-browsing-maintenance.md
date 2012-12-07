@@ -15,6 +15,9 @@ The main bottleneck for improving the discovery by browsing tool is the model us
 
 * The service finding relies on the *FoundService* class, which hardcodes the properties that can be found by the various strategies.
 * The returned JSON message is formatted is a specific & hard-coded way, towards the end of the [ServiceFinderRest](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-server/src/main/java/org/easysoa/registry/dbb/rest/ServiceFinderRest.java) class
+
+Some more specific logic also occurs on the *easysoa-discovery-browsing* project:
+
 * On the client side, the result of the request is first relayed by the node server, which converts the data for the browser, again through a small hard-coded algorithm in [dbb.js](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-discovery-browsing/js/dbb.js).
 * The browser finally grabs the data in [App.js](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-discovery-browsing/www/js/App.js) (see at l.40 the handling of the 'wsdl' event), which instantiates a new "Descriptor" (Backbone model) instance to both store the data & display a radio button to select the service.
 
