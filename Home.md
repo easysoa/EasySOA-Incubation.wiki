@@ -1,3 +1,5 @@
+[[/logo.png|height=75px]]
+
 This repository stores various incubation projects for EasySOA.
 
 ## Projects
