@@ -1,4 +1,4 @@
-[[/logo.png|height=75px]]
+[[https://raw.github.com/wiki/easysoa/EasySOA/logo.png|height=75px]]
 
 This repository stores various incubation projects for EasySOA.
 
