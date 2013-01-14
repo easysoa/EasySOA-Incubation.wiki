@@ -2,7 +2,7 @@
 
 This repository stores various incubation projects for EasySOA.
 
-See more general documentation (prerequisites, build etc.) at on the [main EasySOA wiki](https://github.com/easysoa/EasySOA-Incubation/wiki) .
+See more general documentation (prerequisites, build etc.) at on the [main EasySOA wiki](https://github.com/easysoa/EasySOA/wiki) .
 
 
 ## Projects
