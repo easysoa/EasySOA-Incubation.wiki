@@ -11,9 +11,32 @@
  
 * Run Nuxeo, if everything worked the login screen should be customized to the EasySOA branding.
 
-### Note: Ruby script documentation
+## More
 
-Type `./nuxeo.rb` without arguments to get the available commands.
+Type `./nuxeo.rb` without arguments to get the available commands and see how to deloy to a persistent Nuxeo (rather than the default one, that is cleaned up at each build) :
+
+```
+> AVAILABLE GOALS
+build     : Build with Maven.
+fastbuild : Build with Maven, skip the tests to go faster
+fastestbuild : Build with Maven, skip the tests and run offline to go faster (consequence: won't update any SNAPSHOT from remote repos, like NxStudio plugins)
+test      : Run the Maven tests only, in debug mode
+deploy    : Unzip the Nuxeo distribution if necessary, deploy the marketplace package
+reset     : Delete the unzipped Nuxeo distribution, or reset the data of your custom Nuxeo (works only with Derby/H2 configs)
+run       : Runs Nuxeo
+
+> WARNING
+With the default configuration, the whole Nuxeo distribution is deleted during each build.
+Deploy Nuxeo outside of the repository if you want to keep your data/config
+(its path can be set by creating a "nuxeo-config.rb" from the "nuxeo-config.default.rb" example)
+Tip: you can grab a Nuxeo DM ZIP in ./easysoa-registry-marketplace/target/ after a build.
+
+> EXAMPLES
+./nuxeo.rb test
+./nuxeo.rb fastbuild deploy run
+./nuxeo.rb reset deploy run
+```
+
 
 ## The manual way
 
