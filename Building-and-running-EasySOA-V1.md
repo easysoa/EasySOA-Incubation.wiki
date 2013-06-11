@@ -39,6 +39,9 @@ Tip: you can grab a Nuxeo DM ZIP in ./easysoa-registry-marketplace/target/ after
 
 
 ## The manual way
+You can alternatively use Maven and Nuxeo Marketplace command lines (mvn and nuxeo-ctl mp-xxx commands) to do it. That's actually how the nuxeo.rb script works.
+
+Here's how :
 
 ### Building
 
