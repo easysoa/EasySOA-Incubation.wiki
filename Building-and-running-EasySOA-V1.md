@@ -1,6 +1,16 @@
 ## The easy way
 
-**Through scripts**
+**Through scripts - the quick way**
+(requires Java 7, Maven 3, Ruby as said in prerequisites)
+
+    git clone https://github.com/easysoa/EasySOA-Incubation.git
+    cd EasySOA-Incubation/easysoa-registry-v1
+    mvn clean install -Pmarketplace -DskipTests
+    ./nuxeo.rb deploy
+    YOUR_EASYSOA_INSTALL_PATH=../..
+    cp -rf easysoa-registry-marketplace/target/nuxeo-cap-* $YOUR_EASYSOA_INSTALL_PATH/
+
+**Through scripts - in details**
 
 * Clone the sources (`git clone git://github.com/easysoa/EasySOA-Incubation.git`)
 * [Configure your access to the Nuxeo Studio repository](Configuring the Nuxeo Studio repository settings)
