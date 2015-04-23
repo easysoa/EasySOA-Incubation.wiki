@@ -4,16 +4,16 @@
 
 * Clone the sources (`git clone git://github.com/easysoa/EasySOA-Incubation.git`)
 * [Configure your access to the Nuxeo Studio repository](Configuring the Nuxeo Studio repository settings)
-* Make sure Ruby is installed
+* Make sure Ruby (and Java 7, Maven 3 as said in prerequisites) is installed
 * From a command-line console (Linux/Cygwin), browse to `./easysoa-registry-v1` and run:
 
 > ./nuxeo.rb fastbuild deploy run
- 
-* Run Nuxeo, if everything worked the login screen should be customized to the EasySOA branding.
+
+* which builds but also starts Nuxeo (BEWARE, next build will clean up your data, to change that either move it from ./easysoa-registry-v1/target/nuxeo-cap-* to your install directory, or see below). If everything worked the login screen should be customized to the EasySOA branding.
 
 ## More
 
-Type `./nuxeo.rb` without arguments to get the available commands and see how to deloy to a persistent Nuxeo (rather than the default one, that is cleaned up at each build) :
+Type `./nuxeo.rb` without arguments to get the available commands and see how to deploy to a persistent Nuxeo (rather than the default one, that is cleaned up at each build) :
 
 ```
 > AVAILABLE GOALS
